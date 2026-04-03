@@ -1,0 +1,11 @@
+supplier_id,supplier_name,country,supplier_tier,historical_defect_rate,active_flag
+SUP-01,SoundTech Supplies,USA,tier_1,1.8,True
+SUP-02,AudioWave Manufacturing,China,tier_1,2.4,True
+SUP-03,FashionCore Mills,India,tier_2,3.1,True
+SUP-04,HomeWare Pottery,Mexico,tier_2,2.7,True
+SUP-05,NutriPack Foods,USA,tier_1,1.2,True
+SUP-06,PlayMotion Toys,Vietnam,tier_2,2.9,True
+SUP-07,UrbanCarry Gear,Bangladesh,tier_2,3.5,True
+SUP-08,HydraFlow Plastics,USA,tier_1,1.9,True
+SUP-09,KitchenSafe Glassworks,Turkey,tier_2,2.6,True
+SUP-10,DailyEssentials Retail Goods,USA,tier_3,4.4,False

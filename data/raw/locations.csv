@@ -1,0 +1,11 @@
+location_id,location_name,location_type,region,country,active_flag
+LOC-01,Tampa Store 101,store,Florida,USA,True
+LOC-02,Dallas Warehouse 12,warehouse,Texas,USA,True
+LOC-03,Atlanta Store 22,store,Georgia,USA,True
+LOC-04,San Diego Store 07,store,California,USA,True
+LOC-05,Manhattan Store 11,store,New York,USA,True
+LOC-06,Chicago DC 03,distribution_center,Illinois,USA,True
+LOC-07,Phoenix Store 14,store,Arizona,USA,True
+LOC-08,Richmond Store 04,store,Virginia,USA,True
+LOC-09,Columbus Warehouse 05,warehouse,Ohio,USA,True
+LOC-10,Miami Transit Hub 02,transit_hub,Florida,USA,True

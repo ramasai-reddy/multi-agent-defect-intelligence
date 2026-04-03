@@ -1,0 +1,11 @@
+product_id,sku,product_name,product_category,brand,unit_price,supplier_id,is_fragile,is_perishable,risk_level
+P-101,SKU-EB-001,Wireless Earbuds,Electronics,SoundMax,24.99,SUP-01,True,False,high
+P-102,SKU-BT-002,Bluetooth Speaker,Electronics,BeatBox,39.50,SUP-02,True,False,high
+P-103,SKU-TS-003,Cotton T-Shirt,Apparel,StyleWear,12.00,SUP-03,False,False,low
+P-104,SKU-MG-004,Ceramic Coffee Mug,Home,HomeSip,8.75,SUP-04,True,False,medium
+P-105,SKU-SN-005,Protein Snack Bar,Grocery,NutriGo,2.99,SUP-05,False,True,high
+P-106,SKU-TOY-006,Remote Control Car,Toys,ZoomPlay,18.40,SUP-06,False,False,medium
+P-107,SKU-BG-007,Travel Backpack,Accessories,UrbanTrail,21.30,SUP-07,False,False,low
+P-108,SKU-WB-008,Water Bottle,Home,HydraLife,9.99,SUP-08,False,False,medium
+P-109,SKU-LP-009,Laptop Sleeve,Accessories,TechShield,15.75,SUP-03,False,False,low
+P-110,SKU-GL-010,Glass Food Container,Home,KitchenPure,11.20,SUP-09,True,False,medium

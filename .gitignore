@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test / cache
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# Environment files
+.env
+
+# Logs
+reports/logs/*.log
+
+# Generated reports
+reports/cases/*.json
+reports/cases/*.md
+reports/batches/*.json
+reports/batches/*.md
+reports/chunk_store_debug.json
+
+# Processed data
+data/processed/*.csv
+
+# Models
+models/*.pkl
+models/*metrics.json
+models/*retrained*.pkl
+models/*retrained*.json
+
+# Vector store
+vectorstore/*.pkl
+vectorstore/*.json

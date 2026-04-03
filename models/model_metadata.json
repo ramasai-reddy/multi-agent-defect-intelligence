@@ -1,0 +1,22 @@
+{
+  "project_name": "Multi-Agent Defect Intelligence System",
+  "default_classifier": {
+    "model_name": "defect_classifier.pkl",
+    "model_type": "TF-IDF + LogisticRegression",
+    "status": "baseline",
+    "training_source": "weak_labels_from_rules",
+    "version": "1.0.0"
+  },
+  "retrained_classifier": {
+    "model_name": "defect_classifier_retrained.pkl",
+    "model_type": "TF-IDF + LogisticRegression",
+    "status": "feedback_enhanced",
+    "training_source": "base_data_plus_feedback",
+    "version": "1.1.0"
+  },
+  "retrieval": {
+    "index_name": "rag_tfidf_index.pkl",
+    "index_type": "TF-IDF chunk index",
+    "version": "1.0.0"
+  }
+}
