@@ -1,0 +1,5 @@
+Demo assets generated successfully.
+Single case JSON: D:\GenAIProjects\multi-agent-defect-intelligence\reports\cases\DC-1001_summary.json
+Single case Markdown: D:\GenAIProjects\multi-agent-defect-intelligence\reports\cases\DC-1001_summary.md
+Batch JSON: D:\GenAIProjects\multi-agent-defect-intelligence\reports\batches\demo_assets_batch_summary.json
+Batch Markdown: D:\GenAIProjects\multi-agent-defect-intelligence\reports\batches\demo_assets_batch_summary.md

@@ -101,7 +101,7 @@ def preprocess_data() -> None:
 
 @app.command()
 def preview_processed_data(
-    rows: int = typer.Argument(5, help="Number of rows to preview")
+    rows: int = typer.Option(5, help="Number of rows to preview")
 ) -> None:
     settings = get_settings()
     file_path = settings.raw_data_dir / "defect_cases.csv"
@@ -167,14 +167,14 @@ def build_rag_index() -> None:
 
 
 @app.command()
-def predict_text(text: str = typer.Argument(..., help="Free text defect description")) -> None:
+def predict_text(text: str = typer.Option(..., help="Free text defect description")) -> None:
     prediction = predict_defect_category_from_text(text)
     console.print(f"[bold green]Predicted category:[/bold green] [cyan]{prediction}[/cyan]")
 
 
 @app.command()
 def predict_sample_row(
-    row_number: int = typer.Argument(0, help="Zero-based row number from defect_cases.csv")
+    row_number: int = typer.Option(0, help="Zero-based row number from defect_cases.csv")
 ) -> None:
     settings = get_settings()
     file_path = settings.raw_data_dir / "defect_cases.csv"
@@ -293,7 +293,7 @@ def inspect_severity(
 
 @app.command()
 def inspect_retrieval(
-    row_number: int = typer.Argument(0, help="Zero-based row number from defect_cases.csv")
+    row_number: int = typer.Option(0, help="Zero-based row number from defect_cases.csv")
 ) -> None:
     settings = get_settings()
     file_path = settings.raw_data_dir / "defect_cases.csv"
@@ -340,7 +340,7 @@ def inspect_retrieval(
 
 @app.command()
 def inspect_root_cause(
-    row_number: int = typer.Argument(0, help="Zero-based row number from defect_cases.csv")
+    row_number: int = typer.Option(0, help="Zero-based row number from defect_cases.csv")
 ) -> None:
     settings = get_settings()
     file_path = settings.raw_data_dir / "defect_cases.csv"
@@ -385,7 +385,7 @@ def export_chunk_store_debug() -> None:
 
 @app.command()
 def export_case_report(
-    row_number: int = typer.Argument(0, help="Zero-based row number from defect_cases.csv")
+    row_number: int = typer.Option(0, help="Zero-based row number from defect_cases.csv")
 ) -> None:
     settings = get_settings()
     file_path = settings.raw_data_dir / "defect_cases.csv"
@@ -408,7 +408,7 @@ def export_case_report(
 
 @app.command()
 def run_batch_cases(
-    limit: int = typer.Argument(0, help="Optional limit of rows to process; 0 means all"),
+    limit: int = typer.Option(0, help="Optional limit of rows to process; 0 means all"),
     batch_name: str = typer.Option("sample", help="Batch output name"),
 ) -> None:
     result = run_batch_case_pipeline(
@@ -443,7 +443,7 @@ def run_batch_cases(
 
 @app.command()
 def run_sample_case(
-    row_number: int = typer.Argument(0, help="Zero-based row number from defect_cases.csv")
+    row_number: int = typer.Option(0, help="Zero-based row number from defect_cases.csv")
 ) -> None:
     settings = get_settings()
     file_path = settings.raw_data_dir / "defect_cases.csv"
@@ -493,15 +493,12 @@ def run_sample_case(
 
 @app.command()
 def record_case_feedback(
-    case_id: str = typer.Option(...),
-    corrected_category: str = typer.Argument("", help="Correct defect category"),
-    corrected_severity: str = typer.Argument("", help="Correct severity"),
-    corrected_root_cause: str = typer.Argument("", help="Correct root cause"),
-    notes: str = typer.Option("", help="Optional notes"),
+    case_id: str = typer.Option(..., "--case-id", help="Case ID"),
+    corrected_category: str = typer.Option("", "--corrected-category", help="Correct defect category"),
+    corrected_severity: str = typer.Option("", "--corrected-severity", help="Correct severity"),
+    corrected_root_cause: str = typer.Option("", "--corrected-root-cause", help="Correct root cause"),
+    notes: str = typer.Option("", "--notes", help="Optional notes"),
 ) -> None:
-    """
-    Record feedback for a processed case.
-    """
     path = record_feedback(
         case_id=case_id,
         corrected_category=corrected_category or None,
@@ -512,7 +509,6 @@ def record_case_feedback(
 
     console.print("[bold green]Feedback recorded[/bold green]")
     console.print(f"File: [white]{path}[/white]")
-
 
 @app.command()
 def retrain_model() -> None:
